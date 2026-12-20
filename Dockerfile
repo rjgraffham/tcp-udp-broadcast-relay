@@ -1,4 +1,4 @@
-FROM docker.io/library/alpine:latest@sha256:294b683cb724975bec92580e1e685676bd4b50bda910ddb8c51d4cabeaec77e6
+FROM docker.io/library/alpine:latest@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
 LABEL org.opencontainers.image.source=https://github.com/rjgraffham/tcp-udp-broadcast-relay
 LABEL org.opencontainers.image.description="container for rebroadcasting inbound TCP4 traffic as UDP4 broadcast"
